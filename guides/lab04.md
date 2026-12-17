@@ -91,7 +91,7 @@ Open a shell in the `student` machine.
 1. Install the CSI driver with the required RBAC rules in the `csi` namespace:
 
     ```sh
-    curl -sL https://raw.githubusercontent.com/francescobarbarulo/kubernetes-starter-pack/main/scripts/csi-hostpath-install.sh | sh
+    curl -sL https://raw.githubusercontent.com/cvn-computergross/kubernetes-admin-bootcamp/main/scripts/csi-hostpath-install.sh | sh
     ```
 
 2. The manifest applied above has deployed the CSI driver as StatefulSet. Verify it is up and running.

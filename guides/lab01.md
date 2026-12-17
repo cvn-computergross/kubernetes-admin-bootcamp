@@ -20,7 +20,7 @@ In this lab you are going to create a Kubernetes cluster with `kubeadm`, startin
 2. Prepare the host by installing and configuring prerequisites (e.g. enabling IPv4 forwarding and letting iptables see bridged traffic), a container runtime (`containerd` and `runc`), `kubeadm` and `kubelet`.
 
    ```sh
-   curl -sL https://raw.githubusercontent.com/francescobarbarulo/kubernetes-starter-pack/main/scripts/lab/node-prep.sh | sh
+   curl -sL https://raw.githubusercontent.com/cvn-computergross/kubernetes-admin-bootcamp/main/scripts/lab/node-prep.sh | sh
    ```
 
 3. Create the configuration file for kubeadm.

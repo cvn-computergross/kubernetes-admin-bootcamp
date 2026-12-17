@@ -26,7 +26,7 @@ In this lab you are going to install the Cilium CNI plugin, add a worker node to
    This configuration will be used by the CRI implementation when creating and deleting pods in order to configure the networking interfaces.
 
    ```sh
-   curl -sL https://raw.githubusercontent.com/francescobarbarulo/kubernetes-starter-pack/main/scripts/cni-cilium-install.sh | sh
+   curl -sL https://raw.githubusercontent.com/cvn-computergross/kubernetes-admin-bootcamp/main/scripts/cni-cilium-install.sh | sh
    ```
 
    The script will deploy two Pods:
@@ -83,7 +83,7 @@ Like the control-plane node, the new worker node must be prepared installing and
 3. Install required tools.
 
    ```sh
-   curl -sL https://raw.githubusercontent.com/francescobarbarulo/kubernetes-starter-pack/main/scripts/lab/node-prep.sh | sh
+   curl -sL https://raw.githubusercontent.com/cvn-computergross/kubernetes-admin-bootcamp/main/scripts/lab/node-prep.sh | sh
    ```
 
 4. Run the command printed at step 1 in order to join the worker node to the existing cluster.
