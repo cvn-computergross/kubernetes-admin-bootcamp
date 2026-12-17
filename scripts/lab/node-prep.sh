@@ -16,7 +16,7 @@ curl -sL https://raw.githubusercontent.com/containerd/containerd/main/containerd
 
 if [ ! -d /etc/containerd ]; then mkdir /etc/containerd; fi
 # Set REGISTRY env variable
-curl -sL https://raw.githubusercontent.com/francescobarbarulo/kubernetes-starter-pack/main/scripts/lab/containerd/config.toml | envsubst | tee /etc/containerd/config.toml > /dev/null
+curl -sL https://raw.githubusercontent.com/cvn-computergross/kubernetes-admin-bootcamp/main/scripts/lab/containerd/config.toml | envsubst | tee /etc/containerd/config.toml > /dev/null
 
 systemctl daemon-reload
 systemctl enable --now containerd

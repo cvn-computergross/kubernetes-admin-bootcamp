@@ -18,7 +18,7 @@
 3. [Install and configure prerequisites](https://kubernetes.io/docs/setup/production-environment/container-runtimes/#install-and-configure-prerequisites)
 
   ```sh
-  curl -sL https://raw.githubusercontent.com/francescobarbarulo/kubernetes-starter-pack/main/scripts/network-prerequisites.sh | sh
+  curl -sL https://raw.githubusercontent.com/cvn-computergross/kubernetes-admin-bootcamp/main/scripts/network-prerequisites.sh | sh
   ```
 
 4. Export variables for tool versions
@@ -34,7 +34,7 @@
 5. Install a container runtime (containerd and runc), kubeadm and kubelet
 
   ```sh
-  curl -sL https://raw.githubusercontent.com/francescobarbarulo/kubernetes-starter-pack/main/scripts/node-prep.sh | sh
+  curl -sL https://raw.githubusercontent.com/cvn-computergross/kubernetes-admin-bootcamp/main/scripts/node-prep.sh | sh
   ```
 
 
@@ -43,7 +43,7 @@
 1. Create the configuration file for kubeadm
 
   ```sh
-  curl -sLO https://raw.githubusercontent.com/francescobarbarulo/kubernetes-starter-pack/main/scripts/kubeadm-config.yaml
+  curl -sLO https://raw.githubusercontent.com/cvn-computergross/kubernetes-admin-bootcamp/main/scripts/kubeadm-config.yaml
   ```
 
 2. Boostrap the Kubernetes control-plane components

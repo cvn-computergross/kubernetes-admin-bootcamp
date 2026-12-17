@@ -1,6 +1,6 @@
 #!/bin/bash
 
-REPO=https://raw.githubusercontent.com/francescobarbarulo/kubernetes-starter-pack/main/
+REPO=https://raw.githubusercontent.com/cvn-computergross/kubernetes-admin-bootcamp/main/
 PREFIX=scripts/lab
 
 # Set nf_conntrack_max kernel parameter
