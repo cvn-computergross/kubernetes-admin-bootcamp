@@ -73,10 +73,10 @@ Like the control-plane node, the new worker node must be prepared installing and
 
    ```sh
    export ARCH=amd64
-   export RUNC_VERSION=1.1.11
-   export CONTAINERD_VERSION=1.7.11
-   export CRICTL_VERSION=1.29.0
-   export K8S_VERSION=1.29.4
+   export RUNC_VERSION=1.6.0
+   export CONTAINERD_VERSION=2.3.8
+   export CRICTL_VERSION=1.37.0
+   export K8S_VERSION=1.37.4
    export REGISTRY=172.30.10.11:5000
    ```
 

@@ -25,10 +25,10 @@
 
   ```sh
   export ARCH=amd64
-  export RUNC_VERSION=1.1.7
-  export CONTAINERD_VERSION=1.7.2
-  export CRICTL_VERSION=1.27.1
-  export K8S_VERSION=1.27.3
+  export RUNC_VERSION=1.6.0
+  export CONTAINERD_VERSION=2.3.8
+  export CRICTL_VERSION=1.37.0
+  export K8S_VERSION=1.37.4
   ```
 
 5. Install a container runtime (containerd and runc), kubeadm and kubelet
@@ -59,7 +59,7 @@
 
   ```sh
   export ARCH=amd64
-  export K8S_VERSION=1.27.3
+  export K8S_VERSION=1.37.4
   ``` 
 
 2. Install `kubectl`.
