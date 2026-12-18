@@ -61,10 +61,3 @@ do
   incus init local:base $name -d eth0,ipv4.address=$ipv4_addr --profile k8s
   incus start $name
 done
-
-
-# Create Load Balancer instance
-incus init local:base lb -d eth0,ipv4.address=172.30.10.25 --profile haproxy
-incus start lb
-# Wait for init
-incus exec lb -- cloud-init status --wait
