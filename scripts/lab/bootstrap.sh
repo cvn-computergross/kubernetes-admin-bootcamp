@@ -1,6 +1,6 @@
 #!/bin/bash
 
-REPO=https://raw.githubusercontent.com/cvn-computergross/kubernetes-admin-bootcamp/main/
+REPO=https://raw.githubusercontent.com/cvn-computergross/kubernetes-admin-bootcamp/main
 PREFIX=scripts/lab
 
 # Set nf_conntrack_max kernel parameter
@@ -18,7 +18,12 @@ fi
 modprobe nf_conntrack
 cat /etc/modules | grep nf_conntrack > /dev/null || echo nf_conntrack >> /etc/modules
 
-echo net.netfilter.nf_conntrack_max=$CONNTRACK_MAX > /etc/sysctl.d/99-ksp.conf
+cat > /etc/sysctl.d/99-ksp.conf <<EOF
+net.netfilter.nf_conntrack_max=$CONNTRACK_MAX
+vm.overcommit_memory=1
+kernel.panic=10
+kernel.panic_on_oops=1
+EOF
 sysctl -p /etc/sysctl.d/99-ksp.conf > /dev/null
 
 # Init Incus
@@ -57,3 +62,9 @@ do
   incus start $name
 done
 
+
+# Create Load Balancer instance
+incus init local:base lb -d eth0,ipv4.address=172.30.10.25 --profile haproxy
+incus start lb
+# Wait for init
+incus exec lb -- cloud-init status --wait
